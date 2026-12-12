@@ -1,0 +1,183 @@
+body {
+  @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap");
+  font-family: "Roboto", sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+header,
+footer,
+.hero {
+  background-color: #1f2937;
+}
+
+.logo,
+.hero h1,
+.hero button,
+.action h2,
+.action button {
+  color: #f9faf8;
+}
+
+a,
+.action p,
+.hero p,
+footer {
+  color: #e5e7eb;
+}
+
+button,
+.action-content {
+  background-color: #3882f6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 100px;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  font-size: 18px;
+  gap: 32px;
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+
+/*Hero section*/
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+  gap: 48px;
+}
+
+.hero .hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  flex: auto;
+}
+.hero h1 {
+  font-size: 48px;
+  font-weight: 900;
+  margin: 0;
+}
+.hero p {
+  font-size: 18px;
+}
+.hero button {
+  padding: 8px 32px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: 2px solid #3882f6;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+.hero img {
+  max-width: 450px;
+  min-width: 200px;
+  border-radius: 10px;
+  flex: auto;
+}
+
+/*Inormation section*/
+.info {
+  display: flex;
+  flex-direction: column;
+}
+.info h2 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+  padding: 24px;
+  color: #1f2937;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 100px;
+  gap: 8px;
+}
+.card {
+  max-width: 250px;
+  text-align: center;
+  color: dimgray;
+}
+.card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+.card p {
+  margin: 0;
+}
+
+/*quote section*/
+.quote {
+  background-color: #e5e7eb;
+  padding: 80px 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+blockquote {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+  color: #1f2937;
+  margin-bottom: 0;
+}
+.quote p {
+  align-self: flex-end;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/*action section*/
+
+.action-content {
+  margin: 70px 120px;
+  padding: 64px 150px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+}
+.action h2 {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+.action p {
+  margin: 0;
+  font-size: 18px;
+}
+.action button {
+  padding: 8px 32px;
+  font-size: 20px;
+  flex-shrink: 0;
+  font-weight: bold;
+  border-radius: 8px;
+  border: 2px solid #f9faf8;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px;
+}
