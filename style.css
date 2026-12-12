@@ -13,9 +13,8 @@ footer,
 
 .logo,
 .hero h1,
-.hero button,
-.action h2,
-.action button {
+button,
+.action h2 {
   color: #f9faf8;
 }
 
@@ -86,7 +85,7 @@ a {
   flex-shrink: 0;
 }
 .hero img {
-  max-width: 450px;
+  max-width: 400px;
   min-width: 200px;
   border-radius: 10px;
   flex: auto;
