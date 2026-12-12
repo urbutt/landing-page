@@ -1,7 +1,7 @@
 # Landing Page Project
 
 - [The Odin Project](https://www.theodinproject.com/) Web Development - Foundations Course
-- Tech stack used : HTML CSS
+- Tech stack : HTML CSS
 
 ## Design
 
